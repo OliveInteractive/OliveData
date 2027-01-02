@@ -1,0 +1,65 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.frost_santa_wings.idle": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"wingLeft": {
+					"rotation": [
+						0,
+						"-22 - math.sin(query.anim_time*180)*12",
+						0
+					]
+				},
+				"wingRight": {
+					"rotation": [
+						0,
+						"22 + math.sin(query.anim_time*180)*12",
+						0
+					]
+				}
+			}
+		},
+		"animation.frost_santa_wings.walk": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"wingLeft": {
+					"rotation": [
+						0,
+						"-26 - math.sin(query.anim_time*360)*16",
+						0
+					]
+				},
+				"wingRight": {
+					"rotation": [
+						0,
+						"26 + math.sin(query.anim_time*360)*16",
+						0
+					]
+				}
+			}
+		},
+		"animation.frost_santa_wings.fly": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"wingLeft": {
+					"rotation": [
+						0,
+						"-18 - math.sin(query.anim_time*540)*34",
+						0
+					]
+				},
+				"wingRight": {
+					"rotation": [
+						0,
+						"18 + math.sin(query.anim_time*540)*34",
+						0
+					]
+				}
+			}
+		}
+	}
+}

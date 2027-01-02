@@ -1,0 +1,102 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.candle_aura.idle": {
+			"loop": true,
+			"animation_length": 8,
+			"bones": {
+				"ring": {
+					"rotation": [
+						0,
+						"query.anim_time*45",
+						0
+					]
+				},
+				"candle0": {
+					"position": [
+						0,
+						"math.sin(query.anim_time*90+0)*1.2",
+						0
+					]
+				},
+				"flame0": {
+					"scale": [
+						1,
+						"1+math.sin(query.anim_time*1440+0)*0.12",
+						1
+					]
+				},
+				"candle1": {
+					"position": [
+						0,
+						"math.sin(query.anim_time*90+60)*1.2",
+						0
+					]
+				},
+				"flame1": {
+					"scale": [
+						1,
+						"1+math.sin(query.anim_time*1440+120)*0.12",
+						1
+					]
+				},
+				"candle2": {
+					"position": [
+						0,
+						"math.sin(query.anim_time*90+120)*1.2",
+						0
+					]
+				},
+				"flame2": {
+					"scale": [
+						1,
+						"1+math.sin(query.anim_time*1440+240)*0.12",
+						1
+					]
+				},
+				"candle3": {
+					"position": [
+						0,
+						"math.sin(query.anim_time*90+180)*1.2",
+						0
+					]
+				},
+				"flame3": {
+					"scale": [
+						1,
+						"1+math.sin(query.anim_time*1440+360)*0.12",
+						1
+					]
+				},
+				"candle4": {
+					"position": [
+						0,
+						"math.sin(query.anim_time*90+240)*1.2",
+						0
+					]
+				},
+				"flame4": {
+					"scale": [
+						1,
+						"1+math.sin(query.anim_time*1440+480)*0.12",
+						1
+					]
+				},
+				"candle5": {
+					"position": [
+						0,
+						"math.sin(query.anim_time*90+300)*1.2",
+						0
+					]
+				},
+				"flame5": {
+					"scale": [
+						1,
+						"1+math.sin(query.anim_time*1440+600)*0.12",
+						1
+					]
+				}
+			}
+		}
+	}
+}
